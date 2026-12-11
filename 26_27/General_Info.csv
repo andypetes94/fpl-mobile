@@ -1,0 +1,680 @@
+"id","first_name","second_name","web_name","team","element_type","photo","team_name","short_team_name","strength","strength_overall_home","strength_overall_away","strength_attack_home","strength_attack_away","strength_defence_home","strength_defence_away"
+1,"David","Raya Martín","Raya",1,1,"154561.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+2,"Kepa","Arrizabalaga Revuelta","Arrizabalaga",1,1,"109745.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+3,"Illan","Meslier","Meslier",1,1,"437495.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+4,"Gabriel","dos Santos Magalhães","Gabriel",1,2,"226597.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+5,"Jurriën","Timber","J.Timber",1,2,"445122.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+6,"William","Saliba","Saliba",1,2,"462424.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+7,"Myles","Lewis-Skelly","Lewis-Skelly",1,3,"499169.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+8,"Riccardo","Calafiori","Calafiori",1,2,"466075.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+9,"Piero","Hincapié","Hincapie",1,2,"448104.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+10,"Benjamin","White","White",1,2,"198869.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+11,"Cristhian","Mosquera","Mosquera",1,2,"500040.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+12,"Bukayo","Saka","Saka",1,3,"223340.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+13,"Declan","Rice","Rice",1,3,"204480.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+14,"Eberechi","Eze","Eze",1,3,"232413.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+15,"Martin","Ødegaard","Ødegaard",1,3,"184029.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+16,"Noni","Madueke","Madueke",1,3,"248857.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+17,"Mikel","Merino Zazón","Merino",1,3,"195384.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+18,"Gabriel","Martinelli Silva","Martinelli",1,3,"444145.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+19,"Martín","Zubimendi Ibáñez","Zubimendi",1,3,"481655.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+20,"Max","Dowman","Dowman",1,3,"616077.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+22,"Ethan","Nwaneri","Nwaneri",1,3,"499175.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+23,"Fábio","Ferreira Vieira","Fábio Vieira",1,3,"438098.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+24,"Reiss","Nelson","Nelson",1,3,"200641.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+25,"Viktor","Gyökeres","Gyökeres",1,4,"224117.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+26,"Kai","Havertz","Havertz",1,4,"219847.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+27,"Gabriel","Fernando de Jesus","G.Jesus",1,4,"205651.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+31,"Ezri","Konsa Ngoyo","Konsa",1,2,"199798.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+452,"Bruno","Guimarães Rodriguez Moura","Bruno G.",1,3,"208706.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+557,"Christos","Tzolis","Tzolis",1,3,"439509.jpg","Arsenal","ARS",NA,4,5,0,0,0,0
+29,"Marco","Bizot","M.Bizot",2,1,"72147.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+30,"Lucas","Digne","Digne",2,2,"101188.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+32,"Matty","Cash","Cash",2,2,"199796.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+33,"Tyrone","Mings","Mings",2,2,"149484.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+34,"Pau","Torres","Pau",2,2,"244954.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+35,"Lamare","Bogarde","Bogarde",2,3,"515597.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+36,"Ian","Maatsen","Maatsen",2,2,"441302.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+37,"Victor","Lindelöf","Lindelöf",2,2,"184667.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+38,"Andrés","García","A.García",2,2,"606798.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+39,"Kosta","Nedeljkovic","Nedeljkovic",2,2,"578545.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+41,"Emiliano","Buendía Stati","Buendía",2,3,"195546.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+44,"Leon","Bailey","Bailey",2,3,"215711.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+45,"John","McGinn","McGinn",2,3,"122806.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+46,"Ross","Barkley","Barkley",2,3,"88894.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+47,"Boubacar","Kamara","Kamara",2,3,"226944.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+48,"Amadou","Onana","Onana",2,3,"449871.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+49,"Samuel","Iling-Junior","Iling Jr",2,3,"469247.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+50,"Bradley","Burrowes","Burrowes",2,3,"645618.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+51,"George","Hemmings","George Hemmings",2,3,"577285.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+52,"Alysson Edward Franco","da Rocha dos Santos","Alysson",2,3,"653481.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+53,"Johan","Manzambi","Manzambi",2,3,"614071.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+54,"Joao","Gomes","Gomes",2,3,"448089.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+55,"Ollie","Watkins","Watkins",2,4,"178301.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+56,"Tammy","Abraham","Abraham",2,4,"173879.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+160,"Alejandro","Garnacho Ferreyra","Garnacho",2,3,"493105.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+166,"Nicolas","Jackson","N.Jackson",2,4,"517052.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+582,"Brian","Madjo","Madjo",2,4,"690838.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+596,"Matteo","Ruggeri","Ruggeri",2,2,"487992.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+597,"Zion","Suzuki","Suzuki",2,1,"433969.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+606,"Triston","Rowe","Rowe",2,2,"569577.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+607,"Luka","Lynch","Lynch",2,3,"571380.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+611,"Aaron","Wan-Bissaka","Wan-Bissaka",2,2,"214590.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+618,"Leon","Goretzka","Goretzka",2,3,"119090.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+630,"Taylor","Harwood-Bellis","Harwood-Bellis",2,2,"245719.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+631,"Ibrahim","Mbaye","Mbaye",2,3,"638987.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+667,"James","Wright","Wright",2,1,"481283.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+672,"Modou Kéba","Cissé","Cissé",2,2,"671103.jpg","Aston Villa","AVL",NA,3,3,0,0,0,0
+57,"Đorđe","Petrović","Petrović",3,1,"457569.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+58,"Fraser","Forster","Forster",3,1,"40383.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+59,"Will","Dennis","Dennis",3,1,"444172.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+60,"James","Hill","Hill",3,2,"463981.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+61,"Adrien","Truffert","Truffert",3,2,"494521.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+62,"Bafodé","Diakité","Diakité",3,2,"242882.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+63,"Veljko","Milosavljevic","Milosavljević",3,2,"620487.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+64,"Adam","Smith","Smith",3,2,"54469.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+65,"Julián","Araujo Zúñiga","J.Araujo",3,2,"436893.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+66,"Julio","Soler Barreto","Soler",3,2,"575901.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+67,"Rayan Vitor","Simplício Rocha","Rayan",3,3,"499604.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+68,"Marcus","Tavernier","Tavernier",3,3,"201658.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+69,"Alex","Scott","Scott",3,3,"503139.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+70,"Justin","Kluivert","Kluivert",3,3,"222683.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+71,"Lewis","Cook","Cook",3,3,"155408.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+72,"Ben","Gannon-Doak","Gannon-Doak",3,3,"496208.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+73,"Tyler","Adams","Adams",3,3,"200785.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+74,"David","Brooks","Brooks",3,3,"111317.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+75,"Ryan","Christie","Christie",3,3,"158499.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+76,"Alex","Tóth","Tóth.A",3,3,"614574.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+77,"Amine","Adli","Adli",3,3,"489888.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+78,"Junior","Kroupi","Kroupi.Jr",3,3,"560262.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+79,"Francisco Evanilson","de Lima Barbosa","Evanilson",3,4,"444102.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+80,"Enes","Ünal","Enes Ünal",3,4,"168636.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+81,"Álvaro","Rodríguez","Rodríguez",3,4,"561245.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+566,"António João","Pereira de Albuquerque Tavares da Silva","Silva",3,2,"483067.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+573,"Juanlu","Sánchez","Sanchez",3,2,"494928.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+608,"Daniel","Jebbison","Jebbison",3,4,"523700.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+615,"Michele","Di Gregorio","Di Gregorio",3,1,"230650.jpg","Bournemouth","BOU",NA,3,4,0,0,0,0
+82,"Caoimhín","Kelleher","Kelleher",4,1,"200720.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+83,"Hákon Rafn","Valdimarsson","Valdimarsson",4,1,"507433.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+84,"Nathan","Collins","Collins",4,2,"432830.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+85,"Sepp","van den Berg","Van den Berg",4,2,"444765.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+86,"Keane","Lewis-Potter","Lewis-Potter",4,3,"249231.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+87,"Kristoffer","Ajer","Ajer",4,2,"191866.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+88,"Michael","Kayode","Kayode",4,2,"607464.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+89,"Rico","Henry","Henry",4,2,"194010.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+90,"Aaron","Hickey","Hickey",4,2,"472713.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+92,"Kim","Ji-soo","Ji-soo",4,2,"570241.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+93,"Jannik","Schuster","Schuster",4,2,"513086.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+94,"Kevin","Schade","Schade",4,3,"513418.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+95,"Dango","Ouattara","O.Dango",4,3,"533463.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+96,"Mikkel","Damsgaard","Damsgaard",4,3,"440089.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+97,"Mathias","Jensen","Jensen",4,3,"207283.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+98,"Vitaly","Janelt","Janelt",4,3,"204580.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+99,"Antoni","Milambo","Milambo",4,3,"543295.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+100,"Fábio","Freitas Gouveia Carvalho","Carvalho",4,3,"244858.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+102,"Yehor","Yarmoliuk","Yarmoliuk",4,3,"508395.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+103,"Josh","Dasilva","Dasilva",4,3,"183656.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+105,"Jaidon","Anthony","Anthony",4,3,"444180.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+106,"Igor Thiago","Nascimento Rodrigues","Thiago",4,4,"502500.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+107,"Kaye","Furo","Furo",4,4,"593174.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+108,"Callum","Wilson","Wilson",4,4,"75115.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+565,"Mamadou","Sangaré","M.Sangaré",4,3,"513545.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+620,"El Hadji Malick","Diouf","Diouf",4,2,"613804.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+657,"Gustavo","Nunes Fernandes Gomes","Nunes",4,3,"626464.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+660,"Benjamin","Fredrick","Fredrick",4,2,"612534.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+661,"Ellery","Balcombe","Balcombe",4,1,"235448.jpg","Brentford","BRE",NA,3,4,0,0,0,0
+109,"Bart","Verbruggen","Verbruggen",5,1,"489639.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+111,"Jason","Steele","Steele",5,1,"49262.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+113,"Ferdi","Kadıoğlu","F.Kadıoğlu",5,2,"231416.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+114,"Olivier","Boscagli","Boscagli",5,2,"204120.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+115,"Maxim","De Cuyper","De Cuyper",5,2,"465730.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+116,"Lewis","Dunk","Dunk",5,2,"83299.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+117,"Diego","Coppola","Coppola",5,2,"550090.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+118,"Igor Julio","dos Santos de Paulo","Igor",5,2,"223434.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+119,"João Pedro","Loureiro da Costa","Costinha",5,2,"451490.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+120,"Michael","Svoboda","Svoboda",5,2,"454490.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+121,"Mitoma","Kaoru","Mitoma",5,3,"451340.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+122,"Yankuba","Minteh","Minteh",5,3,"592031.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+123,"Jack","Hinshelwood","Hinshelwood",5,3,"532529.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+124,"Pascal","Groß","Groß",5,3,"60307.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+125,"Georginio","Rutter","Georginio",5,4,"463067.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+126,"Matt","O'Riley","O'Riley",5,3,"219249.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+127,"Diego","Gómez Amarilla","Gomez",5,3,"514254.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+128,"Facundo","Buonanotte","Buonanotte",5,3,"536916.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+129,"Yasin","Ayari","Ayari",5,3,"509416.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+130,"Mats","Wieffer","Wieffer",5,2,"467779.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+132,"Harry","Howell","Howell",5,3,"597320.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+133,"Tom","Watson","Watson",5,3,"549074.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+134,"Nehemiah","Oriola","Oriola",5,3,"556637.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+135,"Zadok","Yohanna","Yohanna",5,3,"700308.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+137,"Stefanos","Tzimas","Tzimas",5,4,"608181.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+138,"Charalampos","Kostoulas","Kostoulas",5,4,"647850.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+139,"Evan","Ferguson","Ferguson",5,4,"487117.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+328,"Pascal","Struijk","Struijk",5,2,"222694.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+504,"Luka","Vušković","Vuskovic",5,2,"610799.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+594,"Promise","David","David",5,4,"538007.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+600,"Ibrahim","Osman","Osman",5,3,"612855.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+605,"Malick","Yalcouyé","Yalcouyé",5,3,"611695.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+614,"Jaouen","Hadjam","Hadjam",5,2,"512123.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+624,"Amario","Cozier-Duberry","Cozier-Duberry",5,3,"519324.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+639,"José María","Andrés Baixauli","Andrés",5,3,"592984.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+652,"Femi","Azeez","Azeez",5,3,"471551.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+658,"Younes","Ibrahim","Ibrahim",5,3,"661016.jpg","Brighton","BHA",NA,4,4,0,0,0,0
+28,"Emiliano","Martínez Romero","Martinez",6,1,"98980.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+40,"Morgan","Rogers","Rogers",6,3,"244850.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+101,"Jordan","Henderson","Henderson",6,3,"56979.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+136,"Danny","Welbeck","Welbeck",6,4,"50175.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+140,"Robert","Lynch Sánchez","Sánchez",6,1,"215059.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+141,"Filip","Jörgensen","Jörgensen",6,1,"508479.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+142,"Reece","James","James",6,2,"225796.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+143,"Trevoh","Chalobah","Chalobah",6,2,"180736.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+144,"Malo","Gusto","Gusto",6,2,"482609.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+145,"Wesley","Fofana","Fofana",6,2,"444463.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+146,"Benoît","Badiashile Mukinayi","B.Badiashile",6,2,"242880.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+148,"Jorrel","Hato","Hato",6,2,"551210.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+149,"Levi","Samuels Colwill","Colwill",6,2,"460028.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+150,"Mamadou","Sarr","M.Sarr",6,2,"574458.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+151,"Josh","Acheampong","Acheampong",6,2,"577016.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+152,"Marco","Palestra","Palestra",6,2,"620109.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+154,"Cole","Palmer","Palmer",6,3,"244851.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+156,"Pedro","Lomba Neto","Neto",6,3,"247632.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+157,"Estêvão","Almeida de Oliveira Gonçalves","Estêvão",6,3,"624773.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+158,"Jamie","Bynoe-Gittens","Gittens",6,3,"463936.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+159,"Moisés","Caicedo Corozo","Caicedo",6,3,"486672.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+161,"Roméo","Lavia","Lavia",6,3,"514356.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+163,"Dário","Luís Essugo","D.Essugo",6,3,"491007.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+164,"Geovany","Quenda","Quenda",6,3,"593117.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+165,"João Pedro","Junqueira de Jesus","João Pedro",6,4,"475168.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+168,"Marc","Guiu Paz","Marc Guiu",6,4,"499309.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+169,"Shumaira","Mheuka","Mheuka",6,4,"567119.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+170,"Emmanuel","Emegha","Emegha",6,4,"503037.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+200,"Maxence","Lacroix","Lacroix",6,2,"437499.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+560,"Mike","Penders","Penders",6,1,"549939.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+561,"Aaron","Anselmino","Anselmino",6,2,"622758.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+568,"Valentín","Barco","Barco",6,3,"543158.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+583,"Pep","Chavarría","Chavarria",6,2,"498444.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+662,"Mahdi","Nicoll-Jazuli","Nicoll-Jazuli",6,3,"636846.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+669,"Teddy","Sharman-Lowe","Sharman-Lowe",6,1,"499857.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+670,"Olutayo","Subuloye","Subuloye",6,2,"616109.jpg","Chelsea","CHE",NA,4,4,0,0,0,0
+91,"Ethan","Pinnock","Pinnock",7,2,"231065.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+104,"Frank","Onyeka","Onyeka",7,3,"428580.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+110,"Carl","Rushworth","Rushworth",7,1,"472739.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+171,"Oliver","Dovin","Dovin",7,1,"484389.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+172,"Ben","Wilson","Wilson",7,1,"110690.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+173,"Bobby","Thomas","Thomas",7,2,"461102.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+174,"Liam","Kitching","Kitching",7,2,"436761.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+175,"Milan","van Ewijk","van Ewijk",7,2,"451284.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+176,"Jay","Dasilva","Dasilva",7,2,"173878.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+177,"Kaine","Kesler-Hayden","Kesler-Hayden",7,2,"465390.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+178,"Jake","Bidwell","Bidwell",7,2,"80178.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+179,"Joel","Latibeaudiere","Latibeaudiere",7,2,"204813.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+180,"Luke","Woolfenden","Woolfenden",7,2,"220583.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+181,"Miguel","Brau","Brau",7,2,"577411.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+182,"Aurèle","Amenda","Amenda",7,2,"539142.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+183,"Jack","Rudoni","Rudoni",7,3,"480457.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+184,"Matt","Grimes","Grimes",7,3,"168144.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+185,"Tatsuhiro","Sakamoto","Sakamoto",7,3,"501459.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+186,"Ephron","Mason-Clark","Mason-Clark",7,3,"241293.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+187,"Josh","Eccles","Eccles",7,3,"439668.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+188,"Victor","Torp","Torp",7,3,"226965.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+189,"George","Shepherd","Shepherd",7,3,"684268.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+190,"Loum","Tchaouna","Tchaouna",7,3,"469272.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+191,"Raphael","Borges Rodrigues","Borges Rodrigues",7,3,"492498.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+192,"Kai","Andrews","Andrews",7,3,"629397.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+193,"Haji","Wright","Wright",7,4,"176412.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+194,"Brandon","Thomas-Asante","Thomas-Asante",7,4,"230730.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+195,"Ellis","Simms","Simms",7,4,"218997.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+196,"Jahnoah","Markelo","Markelo",7,4,"551262.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+197,"Norman","Bassette","Bassette",7,4,"549653.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+492,"Taiwo","Awoniyi","Awoniyi",7,4,"210156.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+575,"Caleb","Yirenkyi","Yirenkyi",7,3,"661888.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+584,"Gustavo","Hamer","Hamer",7,3,"196100.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+599,"Sidiki","Cherif","Cherif",7,4,"627221.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+623,"Dan","Bentley","Bentley",7,1,"79602.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+655,"Yann","Gboho","Gboho",7,3,"242893.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+656,"Stephen","Mfuni","Mfuni",7,2,"566213.jpg","Coventry City","COV",NA,2,2,0,0,0,0
+42,"Evann","Guessand","Guessand",8,3,"485337.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+153,"Axel","Disasi","Disasi",8,2,"220362.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+198,"Dean","Henderson","Henderson",8,1,"172649.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+199,"Walter","Benítez","Benitez",8,1,"121709.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+202,"Chris","Richards","Richards",8,2,"427623.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+203,"Jaydee","Canvot","Canvot",8,2,"651426.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+204,"Tyrick","Mitchell","Mitchell",8,2,"244723.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+205,"Borna","Sosa","Sosa",8,2,"218364.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+206,"Chadi","Riad Dnanou","Chadi Riad",8,2,"515621.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+207,"Oscar","Mingueza","Mingueza",8,2,"242313.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+208,"Ismaïla","Sarr","Sarr",8,3,"232185.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+210,"Adam","Wharton","Wharton",8,3,"496221.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+211,"Yéremy","Pino Santos","Yeremy",8,3,"488024.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+212,"Will","Hughes","Hughes",8,3,"108413.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+213,"Jefferson","Lerma Solís","Lerma",8,3,"152551.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+214,"Daichi","Kamada","Kamada",8,3,"209400.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+215,"Justin","Devenny","Devenny",8,3,"489706.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+216,"Romain","Esse","Esse",8,3,"606921.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+217,"Matheus","França de Oliveira","M.França",8,3,"536694.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+218,"Cheick","Doucouré","Doucouré",8,3,"438464.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+219,"Jesurun","Rak-Sakyi","J.Rak-Sakyi",8,3,"450542.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+220,"Rio","Cardines","Cardines",8,2,"590014.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+221,"Joél","Drakes-Thomas","Drakes-Thomas",8,3,"672492.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+222,"Jørgen","Strand Larsen","Strand Larsen",8,4,"247412.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+223,"Jean-Philippe","Mateta","Mateta",8,4,"231747.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+224,"Eddie","Nketiah","Nketiah",8,4,"205533.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+225,"Christantus","Uche","Uche",8,4,"660392.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+241,"Dwight","McNeil","McNeil",8,3,"433154.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+555,"Remi","Matthews","Matthews",8,1,"169593.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+577,"Takehiro","Tomiyasu","Tomiyasu",8,2,"223723.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+588,"Anan","Khalaili","Khalaili",8,2,"570794.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+595,"Zavier","Gozo","Gozo",8,3,"559152.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+633,"Honest","Ahanor","Ahanor",8,2,"605972.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+643,"Ben","Chilwell","Chilwell",8,2,"172850.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+644,"Quinten","Timber","Timber",8,3,"450063.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+647,"Darío","Osorio","Osorio",8,3,"533646.jpg","Crystal Palace","CRY",NA,2,2,0,0,0,0
+21,"Christian","Nørgaard","Nørgaard",9,3,"128295.jpg","Everton","EVE",NA,3,3,0,0,0,0
+209,"Brennan","Johnson","Johnson",9,3,"242898.jpg","Everton","EVE",NA,3,3,0,0,0,0
+226,"Jordan","Pickford","Pickford",9,1,"111234.jpg","Everton","EVE",NA,3,3,0,0,0,0
+227,"Mark","Travers","Travers",9,1,"229600.jpg","Everton","EVE",NA,3,3,0,0,0,0
+228,"Tom","King","King",9,1,"138001.jpg","Everton","EVE",NA,3,3,0,0,0,0
+229,"James","Tarkowski","Tarkowski",9,2,"17761.jpg","Everton","EVE",NA,3,3,0,0,0,0
+230,"Jarrad","Branthwaite","Branthwaite",9,2,"480455.jpg","Everton","EVE",NA,3,3,0,0,0,0
+231,"Michael","Keane","Keane",9,2,"106611.jpg","Everton","EVE",NA,3,3,0,0,0,0
+232,"Jake","O'Brien","O'Brien",9,2,"512462.jpg","Everton","EVE",NA,3,3,0,0,0,0
+233,"Vitalii","Mykolenko","Mykolenko",9,2,"224967.jpg","Everton","EVE",NA,3,3,0,0,0,0
+234,"Nathan","Patterson","Patterson",9,2,"243571.jpg","Everton","EVE",NA,3,3,0,0,0,0
+235,"Adam","Aznou","Aznou",9,2,"499300.jpg","Everton","EVE",NA,3,3,0,0,0,0
+236,"Kiernan","Dewsbury-Hall","Dewsbury-Hall",9,3,"215413.jpg","Everton","EVE",NA,3,3,0,0,0,0
+238,"Jack","Grealish","Grealish",9,3,"114283.jpg","Everton","EVE",NA,3,3,0,0,0,0
+239,"James","Garner","Garner",9,3,"232928.jpg","Everton","EVE",NA,3,3,0,0,0,0
+242,"Tyrique","George","George",9,3,"550615.jpg","Everton","EVE",NA,3,3,0,0,0,0
+243,"Carlos","Alcaraz Durán","Alcaraz",9,3,"502697.jpg","Everton","EVE",NA,3,3,0,0,0,0
+244,"Harrison","Armstrong","Armstrong",9,3,"609873.jpg","Everton","EVE",NA,3,3,0,0,0,0
+245,"Tyler","Dibling","Dibling",9,3,"496661.jpg","Everton","EVE",NA,3,3,0,0,0,0
+246,"Merlin","Röhl","Röhl",9,3,"513466.jpg","Everton","EVE",NA,3,3,0,0,0,0
+247,"Hayden","Hackney","Hackney",9,3,"244860.jpg","Everton","EVE",NA,3,3,0,0,0,0
+248,"Norberto Bercique","Gomes Betuncal","Beto",9,4,"486385.jpg","Everton","EVE",NA,3,3,0,0,0,0
+249,"Thierno","Barry","Barry",9,4,"586309.jpg","Everton","EVE",NA,3,3,0,0,0,0
+649,"Ainsley","Maitland-Niles","Maitland-Niles",9,2,"154043.jpg","Everton","EVE",NA,3,3,0,0,0,0
+654,"Braiden","Graham","Graham",9,3,"629068.jpg","Everton","EVE",NA,3,3,0,0,0,0
+676,"George","Pickford","G. Pickford",9,1,"565410.jpg","Everton","EVE",NA,3,3,0,0,0,0
+250,"Bernd","Leno","Leno",10,1,"80201.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+251,"Benjamin","Lecomte","Lecomte",10,1,"86873.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+252,"Alfie","McNally","McNally",10,1,"505079.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+253,"Joachim","Andersen","Andersen",10,2,"174874.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+254,"Antonee","Robinson","Robinson",10,2,"169528.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+255,"Jorge","Cuenca Barreno","J.Cuenca",10,2,"246301.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+256,"Kenny","Tete","Tete",10,2,"167074.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+257,"Calvin","Bassey","Bassey",10,2,"232892.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+258,"Timothy","Castagne","Castagne",10,2,"166477.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+261,"Alex","Iwobi","Iwobi",10,3,"153133.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+262,"Emile","Smith Rowe","Smith Rowe",10,3,"209289.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+263,"Kevin","Santos Lopes de Macedo","Kevin",10,3,"560552.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+264,"Oscar","Bobb","Bobb",10,3,"477555.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+265,"Sander","Berge","Berge",10,3,"207189.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+266,"Tom","Cairney","Cairney",10,3,"76357.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+268,"Josh","King","King",10,3,"577725.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+269,"Ryan","Sessegnon","Sessegnon",10,2,"184349.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+270,"Harrison","Reed","Reed",10,3,"153366.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+271,"Rodrigo","Muniz Carvalho","Muniz",10,4,"244042.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+272,"Jonah","Kusi-Asare","Kusi-Asare",10,4,"631786.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+569,"Gonzalo","García","Gonzalo",10,4,"551466.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+570,"César","Palacios","Palacios",10,3,"571779.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+580,"Shea","Charles","Charles",10,3,"463210.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+610,"Luc","De Fougerolles","De Fougerolles",10,2,"547686.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+626,"Macaulay","Zepa","Zepa",10,3,"616069.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+635,"Hugo","Larsson","Larsson",10,3,"551050.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+636,"Manuel Ángel","Morán Ibáñez","Ángel",10,3,"500033.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+650,"David","Affengruber","Affengruber",10,2,"442299.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+674,"Dino","Kaiser","Kaiser",10,1,"605845.jpg","Fulham","FUL",NA,2,3,0,0,0,0
+240,"Tim","Iroegbunam","Iroegbunam",11,3,"490094.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+273,"Dillon","Phillips","Phillips",11,1,"167825.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+274,"Jack","Butland","Butland",11,1,"105666.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+275,"Harvey","Cartwright","Cartwright",11,1,"494950.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+276,"Thimothée","Lo-Tutala","Lo-Tutala",11,1,"444307.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+277,"John","Egan","Egan",11,2,"108416.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+278,"Charlie","Hughes","Hughes",11,2,"501902.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+279,"Semi","Ajayi","Ajayi",11,2,"146426.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+280,"Lewie","Coyle","Coyle",11,2,"193278.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+281,"Cody","Drameh","Drameh",11,2,"433590.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+282,"Ryan","Giles","Giles",11,2,"232351.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+283,"Matty","Jacob","Jacob",11,2,"449428.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+284,"Cathal","McCarthy","McCarthy",11,2,"661800.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+285,"Paddy","McNair","McNair",11,2,"160817.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+286,"Mohamed","Belloumi","Belloumi",11,3,"540324.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+287,"Liam","Millar","Millar",11,3,"232905.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+288,"Kieran","Dowell","Dowell",11,3,"171270.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+289,"Matt","Crooks","Crooks",11,3,"101282.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+290,"Regan","Slater","Slater",11,3,"243413.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+291,"Eliot","Matazo","Matazo",11,3,"465525.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+292,"Abdülkadir","Ömür","Ömür",11,3,"208481.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+293,"Abu","Kamara","Kamara",11,3,"490161.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+294,"Óscar","Zambrano","Zambrano",11,3,"553783.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+295,"Oli","McBurnie","McBurnie",11,4,"169432.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+296,"David","Akintola","Akintola",11,3,"213292.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+297,"Darko","Gyabi","Gyabi",11,3,"470294.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+298,"Enis","Destan","Destan",11,4,"500957.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+299,"Mason","Burstow","Burstow",11,4,"534392.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+340,"Joe","Gelhardt","Gelhardt",11,3,"462635.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+556,"Matt","Targett","Targett",11,2,"169359.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+563,"Hidemasa","Morita","Morita",11,3,"445028.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+572,"Konstantinos","Tzolakis","Tzolakis",11,1,"473284.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+574,"Jens","Hjertø-Dahl","Hjertø-Dahl",11,3,"552946.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+576,"Elliot","Stroud","Stroud",11,3,"608227.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+585,"Lucas","Herrington","Herrington",11,2,"597462.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+586,"Nobel","Mendy","Mendy",11,2,"606930.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+589,"Lucas","Gourna-Douath","Gourna-Douath",11,3,"469266.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+617,"Mohamed-Ali","Cho","Cho",11,3,"490884.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+632,"Ilyas","Ansah","Ansah",11,4,"626751.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+637,"Robinio","Vaz","Vaz",11,4,"631000.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+638,"Brooke","Norton-Cuffy","Norton-Cuffy",11,2,"496181.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+642,"Sorba","Thomas","Thomas",11,3,"243951.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+645,"Christos","Mouzakitis","Mouzakitis",11,3,"647839.jpg","Hull City","HUL",NA,2,2,0,0,0,0
+259,"Issa","Diop","Diop",12,2,"219924.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+267,"Saša","Lukić","Lukić",12,3,"212314.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+300,"Christian","Walton","Walton",12,1,"108813.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+301,"Alex","Palmer","Palmer",12,1,"112520.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+302,"David","Button","Button",12,1,"50093.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+303,"Cédric","Kipré","Kipré",12,2,"183015.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+304,"Dara","O'Shea","O'Shea",12,2,"216616.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+305,"Leif","Davis","Davis",12,2,"455084.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+306,"Jacob","Greaves","Greaves",12,2,"449429.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+307,"Ben","Johnson","Johnson",12,2,"222018.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+308,"Darnell","Furlong","Furlong",12,2,"176420.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+309,"Marcelino","Núñez","Núñez",12,3,"501390.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+310,"Azor","Matusiwa","Matusiwa",12,3,"241117.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+311,"Wes","Burns","Burns",12,3,"149929.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+312,"Jack","Taylor","Taylor",12,3,"231899.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+313,"Jack","Clarke","Clarke",12,3,"443261.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+314,"Chiedozie","Ogbene","Ogbene",12,3,"229164.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+315,"Abdul","Fatawu","Fatawu",12,3,"531442.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+316,"Emersonn","Correia da Silva","Emersonn",12,4,"543968.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+317,"George","Hirst","Hirst",12,4,"222625.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+318,"Jaden","Philogene","Philogene",12,3,"481624.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+319,"Sam","Szmodics","Szmodics",12,3,"172453.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+320,"Chuba","Akpom","Akpom",12,4,"147675.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+321,"Sindre","Walle Egeli","Walle Egeli",12,4,"557012.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+322,"Ali","Al-Hamadi","Al-Hamadi",12,4,"462387.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+323,"Kasey","McAteer","McAteer",12,3,"461587.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+324,"Anis","Mehmeti","Mehmeti",12,3,"232457.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+554,"Kayne","van Oevelen","Van Oevelen",12,1,"546600.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+562,"Daizen","Maeda","Maeda",12,3,"442967.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+564,"Kjell","Scherpen","Scherpen",12,1,"240514.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+571,"Florentino Ibrain","Morris Luís","Florentino",12,3,"216055.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+591,"Julio","Enciso","Enciso",12,3,"474120.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+592,"Abdoul","Ouattara","Ouattara",12,2,"572584.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+602,"Cameron","Humphreys","Humphreys",12,3,"524180.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+619,"Exequiel","Palacios","Palacios",12,3,"218543.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+640,"Zian","Flemming","Flemming",12,4,"431639.jpg","Ipswich Town","IPS",NA,2,2,0,0,0,0
+260,"Harry","Wilson","Wilson",13,3,"153682.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+326,"Lucas Estella","Perri","Perri",13,1,"201595.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+327,"Jaka","Bijol","Bijol",13,2,"434752.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+329,"Joe","Rodon","Rodon",13,2,"214225.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+330,"Jayden","Bogle","Bogle",13,2,"226182.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+331,"Gabriel","Gudmundsson","Gudmundsson",13,2,"243526.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+332,"James","Justin","Justin",13,2,"220627.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+333,"Sebastiaan","Bornauw","Bornauw",13,2,"437738.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+334,"Tarik","Muharemović","Muharemović",13,2,"522047.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+335,"Anton","Stach","Stach",13,3,"466525.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+336,"Noah","Okafor","Okafor",13,3,"435997.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+337,"Brenden","Aaronson","Aaronson",13,3,"427637.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+338,"Ethan","Ampadu","Ampadu",13,3,"199598.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+339,"Sean","Longstaff","Longstaff",13,3,"180135.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+341,"Wilfried","Gnonto","Gnonto",13,3,"492859.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+342,"Jack","Harrison","Harrison",13,3,"221399.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+343,"Daniel","James","James",13,3,"200617.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+344,"Ilia","Gruev","Gruev",13,3,"486520.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+345,"Tanaka","Ao","Tanaka",13,3,"248056.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+346,"Dominic","Calvert-Lewin","Calvert-Lewin",13,4,"177815.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+347,"Lukas","Nmecha","Nmecha",13,4,"174594.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+348,"Joël","Piroe","Piroe",13,4,"235826.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+349,"Mateo","Joseph Fernández-Regatillo","Mateo Joseph",13,4,"565297.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+385,"James","Trafford","Trafford",13,1,"432720.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+598,"Nico","Elvedi","Elvedi",13,2,"173774.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+603,"Jayden","Lienou","Lienou",13,2,"643970.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+604,"Alfie","Cresswell","Cresswell",13,3,"592740.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+625,"Alex","Cairns","Cairns",13,1,"97846.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+629,"Michael","Zetterer","Zetterer",13,1,"155465.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+641,"Melvin","Bard","Bard",13,2,"437497.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+648,"Jean-Mattéo","Bahoya","Bahoya",13,3,"587982.jpg","Leeds","LEE",NA,3,3,0,0,0,0
+350,"Alisson","Becker","A.Becker",14,1,"116535.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+351,"Giorgi","Mamardashvili","Mamardashvili",14,1,"449027.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+352,"Freddie","Woodman","Woodman",14,1,"155503.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+353,"Armin","Pecsi","Pecsi",14,1,"586268.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+354,"Vitezslav","Jaros","Jaros",14,1,"432987.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+355,"Harvey","Davies","Davies",14,1,"464353.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+356,"Virgil","van Dijk","Virgil",14,2,"97032.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+357,"Jeremie","Frimpong","Frimpong",14,2,"216094.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+358,"Milos","Kerkez","Kerkez",14,2,"544877.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+359,"Joe","Gomez","Gomez",14,2,"171287.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+360,"Conor","Bradley","Bradley",14,2,"492777.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+361,"Wellity","Lucky","Lucky",14,2,"519440.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+362,"Jeremy","Jacquet","Jacquet",14,2,"606702.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+363,"Giovanni","Leoni","Leoni",14,2,"647681.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+364,"Kostas","Tsimikas","Tsimikas",14,2,"214285.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+365,"Calvin","Ramsay","Ramsay",14,2,"489580.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+366,"Florian","Wirtz","Wirtz",14,3,"494595.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+367,"Cody","Gakpo","Gakpo",14,3,"243298.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+368,"Dominik","Szoboszlai","Szoboszlai",14,3,"424876.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+369,"Rio","Ngumoha","Ngumoha",14,3,"611922.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+370,"Federico","Chiesa","Chiesa",14,3,"223541.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+371,"Ryan","Gravenberch","Gravenberch",14,3,"441266.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+372,"Alexis","Mac Allister","Mac Allister",14,3,"243016.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+373,"Curtis","Jones","C.Jones",14,3,"206915.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+374,"Endo","Wataru","Endo",14,3,"158983.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+375,"Trey","Nyoni","Nyoni",14,3,"591386.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+376,"Stefan","Bajčetić Maquieira","Bajcetic",14,3,"535928.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+377,"Victor","Munoz","Munoz",14,3,"551499.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+378,"James","McConnell","McConnell",14,3,"491501.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+379,"Alexander","Isak","Isak",14,4,"219168.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+380,"Hugo","Ekitiké","Ekitiké",14,4,"510663.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+381,"Lewis","Koumas","Koumas",14,3,"514514.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+382,"Jayden","Danns","Danns",14,4,"500058.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+383,"Harvey","Elliott","Elliott",14,3,"444884.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+579,"Ronald","Araujo","Araujo",14,2,"445087.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+627,"Bradley","Barcola","Barcola",14,3,"482616.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+678,"Luke","Chambers","Chambers",14,2,"462491.jpg","Liverpool","LIV",NA,4,4,0,0,0,0
+155,"Enzo","Fernández","Enzo",15,3,"448047.jpg","Man City","MCI",NA,4,5,0,0,0,0
+237,"Iliman","Ndiaye","Ndiaye",15,3,"440993.jpg","Man City","MCI",NA,4,5,0,0,0,0
+384,"Gianluigi","Donnarumma","Donnarumma",15,1,"204936.jpg","Man City","MCI",NA,4,5,0,0,0,0
+386,"Marcus","Bettinelli","Bettinelli",15,1,"122074.jpg","Man City","MCI",NA,4,5,0,0,0,0
+387,"Nico","O'Reilly","O'Reilly",15,2,"472769.jpg","Man City","MCI",NA,4,5,0,0,0,0
+388,"Marc","Guéhi","Guéhi",15,2,"209036.jpg","Man City","MCI",NA,4,5,0,0,0,0
+389,"Matheus","Nunes","Matheus N.",15,2,"465351.jpg","Man City","MCI",NA,4,5,0,0,0,0
+390,"Rúben","dos Santos Gato Alves Dias","Rúben",15,2,"171314.jpg","Man City","MCI",NA,4,5,0,0,0,0
+391,"Joško","Gvardiol","Gvardiol",15,2,"477424.jpg","Man City","MCI",NA,4,5,0,0,0,0
+392,"Rayan","Aït-Nouri","Aït-Nouri",15,2,"448514.jpg","Man City","MCI",NA,4,5,0,0,0,0
+393,"Abdukodir","Khusanov","Khusanov",15,2,"578153.jpg","Man City","MCI",NA,4,5,0,0,0,0
+394,"Max","Alleyne","Alleyne",15,2,"494307.jpg","Man City","MCI",NA,4,5,0,0,0,0
+395,"Rico","Lewis","Lewis",15,2,"477064.jpg","Man City","MCI",NA,4,5,0,0,0,0
+396,"Vitor","de Oliveira Nunes dos Reis","Vitor Reis",15,2,"616222.jpg","Man City","MCI",NA,4,5,0,0,0,0
+397,"Antoine","Semenyo","Semenyo",15,3,"437730.jpg","Man City","MCI",NA,4,5,0,0,0,0
+398,"Phil","Foden","Foden",15,3,"209244.jpg","Man City","MCI",NA,4,5,0,0,0,0
+399,"Rayan","Cherki","Cherki",15,3,"466052.jpg","Man City","MCI",NA,4,5,0,0,0,0
+400,"Jérémy","Doku","Doku",15,3,"248875.jpg","Man City","MCI",NA,4,5,0,0,0,0
+402,"Rodrigo 'Rodri'","Hernandez Cascante","Rodrigo",15,3,"220566.jpg","Man City","MCI",NA,4,5,0,0,0,0
+404,"Tijjani","Reijnders","Reijnders",15,3,"433036.jpg","Man City","MCI",NA,4,5,0,0,0,0
+406,"Mateo","Kovačić","Kovačić",15,3,"91651.jpg","Man City","MCI",NA,4,5,0,0,0,0
+407,"Claudio","Echeverri","Echeverri",15,3,"575204.jpg","Man City","MCI",NA,4,5,0,0,0,0
+408,"Kalvin","Phillips","Phillips",15,3,"155405.jpg","Man City","MCI",NA,4,5,0,0,0,0
+409,"Divine","Mukasa","Mukasa",15,3,"590039.jpg","Man City","MCI",NA,4,5,0,0,0,0
+410,"Jeremy","Monga","Monga",15,3,"649208.jpg","Man City","MCI",NA,4,5,0,0,0,0
+411,"Erling","Haaland","Haaland",15,4,"223094.jpg","Man City","MCI",NA,4,5,0,0,0,0
+481,"Elliot","Anderson","Anderson",15,3,"215379.jpg","Man City","MCI",NA,4,5,0,0,0,0
+587,"Gerónimo","Rulli","Rulli",15,1,"106921.jpg","Man City","MCI",NA,4,5,0,0,0,0
+616,"Ayyoub","Bouaddi","Bouaddi",15,3,"637238.jpg","Man City","MCI",NA,4,5,0,0,0,0
+621,"Ryan","McAidoo","McAidoo",15,3,"616288.jpg","Man City","MCI",NA,4,5,0,0,0,0
+622,"Kaden","Braithwaite","Braithwaite",15,2,"554054.jpg","Man City","MCI",NA,4,5,0,0,0,0
+628,"Allan","Andrade Elias","Allan",15,3,"624777.jpg","Man City","MCI",NA,4,5,0,0,0,0
+653,"Floyd","Samba","Samba",15,3,"595480.jpg","Man City","MCI",NA,4,5,0,0,0,0
+43,"Youri","Tielemans","Tielemans",16,3,"166989.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+131,"Carlos","Baleba","Baleba",16,3,"535301.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+162,"Andrey","Nascimento dos Santos","Andrey Santos",16,3,"532605.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+325,"Karl","Darlow","Darlow",16,1,"59735.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+412,"Senne","Lammens","Lammens",16,1,"465247.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+413,"Altay","Bayındır","Bayindir",16,1,"451302.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+414,"Tom","Heaton","Heaton",16,1,"21205.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+415,"Patrick","Dorgu","Dorgu",16,3,"596777.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+416,"Matthijs","de Ligt","De Ligt",16,2,"209365.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+417,"Diogo","Dalot Teixeira","Dalot",16,2,"216051.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+418,"Harry","Maguire","Maguire",16,2,"95658.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+419,"Lisandro","Martínez","Martinez",16,2,"221820.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+420,"Leny","Yoro","Yoro",16,2,"550864.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+421,"Ayden","Heaven","Heaven",16,2,"606745.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+422,"Noussair","Mazraoui","Mazraoui",16,2,"230001.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+423,"Luke","Shaw","Shaw",16,2,"106760.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+424,"Harry","Amass","Amass",16,2,"577974.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+425,"Tyler","Fredricson","Fredricson",16,2,"547676.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+426,"Bruno","Borges Fernandes","B.Fernandes",16,3,"141746.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+427,"Bryan","Mbeumo","Mbeumo",16,3,"446008.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+428,"Matheus","Santos Carneiro da Cunha","Cunha",16,3,"430871.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+429,"Marcus","Rashford","Rashford",16,3,"176297.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+430,"Mason","Mount","Mount",16,3,"184341.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+431,"Amad","Diallo","Amad",16,3,"493250.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+432,"Kobbie","Mainoo","Mainoo",16,3,"516895.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+433,"Manuel","Ugarte Ribeiro","Ugarte",16,3,"232112.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+434,"Jack","Fletcher","J.Fletcher",16,3,"547037.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+435,"Shea","Lacey","Lacey",16,3,"576628.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+436,"Toby","Collyer","Collyer",16,3,"490881.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+437,"Bendito","Mantato","Bendito Mantato",16,3,"576620.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+438,"Tyler","Fletcher","Fletcher",16,3,"519913.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+439,"Benjamin","Sesko","Šeško",16,4,"485711.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+440,"Joshua","Zirkzee","Zirkzee",16,4,"458249.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+441,"Chido","Obi","Obi",16,4,"596047.jpg","Man Utd","MUN",NA,3,3,0,0,0,0
+405,"Nico","González Iglesias","N.Gonzalez",17,3,"465694.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+442,"Nick","Pope","Pope",17,1,"98747.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+443,"Mark","Gillespie","Gillespie",17,1,"81441.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+444,"Ewen","Jaouen","Jaouen",17,1,"554578.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+445,"Malick","Thiaw","Thiaw",17,2,"465642.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+446,"Fabian","Schär","Schär",17,2,"119471.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+447,"Sven","Botman","Botman",17,2,"220237.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+448,"Dan","Burn","Burn",17,2,"78916.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+449,"Lewis","Hall","Hall",17,2,"487838.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+450,"Tino","Livramento","Livramento",17,2,"441191.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+451,"Alex","Murphy","A.Murphy",17,2,"545477.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+453,"Harvey","Barnes","Barnes",17,3,"201666.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+454,"Anthony","Elanga","Elanga",17,3,"449434.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+456,"Jacob","Ramsey","J.Ramsey",17,3,"232653.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+457,"Jacob","Murphy","J.Murphy",17,3,"114243.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+458,"Joelinton Cássio","Apolinário de Lira","Joelinton",17,3,"180974.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+459,"Lewis","Miley","L.Miley",17,3,"547719.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+460,"Joe","Willock","Willock",17,3,"200089.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+461,"Bazoumana","Touré","Touré",17,3,"611665.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+462,"Sean","Steur","Steur",17,3,"636852.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+463,"Nick","Woltemade","Woltemade",17,4,"470313.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+464,"Yoane","Wissa","Wissa",17,4,"216646.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+465,"William","Osula","Osula",17,4,"538207.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+466,"Sean","Neave","Neave",17,4,"599303.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+559,"Aladji","Bamba","Bamba",17,3,"632794.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+567,"Lukás","Hornícek","Horníček",17,1,"470551.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+593,"Amar","Dedic","Dedić",17,2,"463726.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+609,"Leo","Shahar","Shahar",17,2,"553746.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+634,"Matias","Fernandez-Pardo","Fernandez-Pardo",17,4,"613221.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+659,"Mason","Miley","Miley",17,3,"665243.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+663,"Miodrag","Pivas","Pivas",17,2,"578512.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+664,"Vakhtang","Salia","Salia",17,4,"601767.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+665,"Michael","Mills","Mills",17,3,"655585.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+666,"Kyran","Thompson","Thompson",17,3,"671875.jpg","Newcastle","NEW",NA,3,3,0,0,0,0
+167,"Liam","Delap","Delap",18,4,"463034.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+201,"Daniel","Muñoz Mejía","Muñoz",18,2,"247348.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+467,"Matz","Sels","Sels",18,1,"85633.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+468,"John Victor","Maciel Furtado","John",18,1,"221389.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+469,"Neco","Williams","N.Williams",18,2,"215136.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+470,"Felipe","Rodrigues da Silva","Morato",18,2,"485047.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+471,"Nikola","Milenković","Milenković",18,2,"227444.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+472,"Murillo","Costa dos Santos","Murillo",18,2,"575476.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+473,"Ola","Aina","Aina",18,2,"159506.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+474,"Jair","Paula da Cunha Filho","Jair Cunha",18,2,"575458.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+475,"Nicolò","Savona","Savona",18,2,"500151.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+476,"Omar","Richards","O.Richards",18,2,"204822.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+477,"Zach","Abbott","Abbott",18,2,"549067.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+478,"Luca","Netz","Netz",18,2,"470315.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+479,"Tyler","Bindon","Bindon",18,2,"538638.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+480,"Morgan","Gibbs-White","Gibbs-White",18,3,"222531.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+482,"Callum","Hudson-Odoi","Hudson-Odoi",18,3,"209046.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+483,"Dan","Ndoye","Ndoye",18,3,"456512.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+484,"Omari","Hutchinson","Hutchinson",18,3,"503301.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+485,"Dilane","Bakwa","Bakwa",18,3,"476887.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+486,"James","McAtee","McAtee",18,3,"432714.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+487,"Nicolás","Domínguez","Dominguez",18,3,"250199.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+488,"Ibrahim","Sangaré","I.Sangaré",18,3,"210462.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+489,"Ryan","Yates","Yates",18,3,"204968.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+490,"Chris","Wood","Wood",18,4,"60689.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+491,"Igor Jesus","Maciel da Cruz","Igor Jesus",18,4,"482973.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+493,"Arnaud","Kalimuendo","Kalimuendo",18,4,"465680.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+558,"Xaver","Schlager","Schlager",18,3,"204561.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+581,"Ousmane","Diomande","Diomande",18,2,"568420.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+590,"Steven","Benda","Benda",18,1,"428971.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+679,"Grady","McDonnell","McDonnell",18,3,"595085.jpg","Nott'm Forest","NFO",NA,3,2,0,0,0,0
+112,"Jan Paul","van Hecke","Van Hecke",19,2,"469142.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+147,"Tosin","Adarabioyo","Tosin",19,2,"109646.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+401,"Omar","Marmoush","Marmoush",19,4,"438234.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+403,"Sávio","Moreira de Oliveira","Sávio",19,3,"510281.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+455,"Sandro","Tonali","Tonali",19,3,"432422.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+494,"Guglielmo","Vicario","Vicario",19,1,"184254.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+495,"Brandon","Austin","Austin",19,1,"214572.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+496,"Antonín","Kinský","Kinsky",19,1,"485055.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+497,"Martin","Dubravka","Dubravka",19,1,"67089.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+498,"Marcos","Senesi Barón","Senesi",19,2,"221466.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+499,"Pedro","Porro Sauceda","Pedro Porro",19,2,"441164.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+500,"Cristian","Romero","Romero",19,2,"221632.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+502,"Andrew","Robertson","Robertson",19,2,"122798.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+503,"Micky","van de Ven","Van de Ven",19,2,"491279.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+505,"Djed","Spence","Spence",19,2,"232859.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+506,"Destiny","Udogie","Udogie",19,2,"487053.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+507,"Ashley","Phillips","Phillips",19,2,"548308.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+508,"Ben","Davies","Davies",19,2,"115556.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+509,"Jun'ai","Byfield","Byfield",19,2,"640419.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+510,"James","Rowswell","Rowswell",19,2,"499716.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+511,"João Victor","de Souza Menezes","Souza",19,2,"616221.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+512,"Mohammed","Kudus","Kudus",19,3,"460842.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+513,"Xavi","Simons","Xavi",19,3,"493362.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+514,"Mathys","Tel","Tel",19,3,"511499.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+515,"James","Maddison","Maddison",19,3,"172780.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+516,"Rodrigo","Bentancur","Bentancur",19,3,"202993.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+517,"Wilson","Odobert","Odobert",19,3,"550839.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+518,"Pape Matar","Sarr","P.M.Sarr",19,3,"482442.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+519,"Conor","Gallagher","Gallagher",19,3,"232787.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+520,"Lucas","Bergvall","Bergvall",19,3,"570526.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+521,"Dejan","Kulusevski","Kulusevski",19,3,"445044.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+522,"Archie","Gray","Gray",19,3,"547701.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+523,"Mikey","Moore","Moore",19,3,"499721.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+524,"Callum","Olusesi","Olusesi",19,3,"499726.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+525,"Mateus","Fernandes","Fernandes",19,3,"551226.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+526,"Dominic","Solanke-Mitchell","Solanke",19,4,"154566.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+527,"Richarlison","de Andrade","Richarlison",19,4,"212319.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+528,"Dane","Scarlett","Scarlett",19,4,"490145.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+578,"Mykhailo","Mudryk","Mudryk",19,3,"465920.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+601,"Luca","Williams-Barnett","Williams-Barnett",19,3,"611917.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+671,"Luca","Gunter","Gunter",19,1,"536108.jpg","Spurs","TOT",NA,3,3,0,0,0,0
+501,"Kevin","Danso","Danso",20,2,"135720.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+529,"Robin","Roefs","Roefs",20,1,"498016.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+530,"Anthony","Patterson","Patterson",20,1,"232571.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+531,"Melker","Ellborg","Ellborg",20,1,"515046.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+532,"Daniel","Ballard","Ballard",20,2,"223827.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+533,"Nordi","Mukiele","Mukiele",20,2,"200834.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+534,"Trai","Hume","Hume",20,2,"487676.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+535,"Omar","Alderete","Alderete",20,2,"201895.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+536,"Reinildo","Mandava","Reinildo",20,2,"434399.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+537,"Jenson","Seelt","Seelt",20,2,"519634.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+538,"Leo Fuhr","Hjelde","Hjelde",20,2,"477547.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+539,"Luke","O'Nien","O'Nien",20,2,"167512.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+540,"Arthur","Masuaku","Masuaku",20,2,"105717.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+541,"Thomas","Meunier","Meunier",20,2,"93605.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+542,"Enzo","Le Fée","E.Le Fée",20,3,"484420.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+543,"Habib","Diarra","Diarra",20,3,"547027.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+544,"Granit","Xhaka","Xhaka",20,3,"84450.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+545,"Noah","Sadiki","Sadiki",20,3,"577669.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+546,"Simon","Adingra","Adingra",20,3,"535818.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+547,"Romaine","Mundle","Mundle",20,3,"461199.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+548,"Chris","Rigg","Rigg",20,3,"554197.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+549,"Chemsdine","Talbi","Talbi",20,3,"549912.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+550,"Djiamgone Jocelin Ta","Bi","Jocelin.T",20,3,"699989.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+551,"Nilson","Angulo","N.Angulo",20,3,"536661.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+552,"Brian","Brobbey","Brobbey",20,4,"441264.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+553,"Wilson","Isidor","Isidor",20,4,"437505.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+612,"Dayann","Méthalie","Methalie",20,2,"638411.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+613,"Jules","Ahoka","Ahoka",20,3,"696104.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+646,"Malick","Fofana","Fofana",20,3,"549940.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+651,"Juan","Angulo","J.Angulo",20,4,"661313.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+668,"Tymur","Tutierov","Tutierov",20,3,"604211.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+673,"Alan","Browne","Browne",20,3,"171422.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+675,"Tom","Proctor","Proctor",20,3,"629583.jpg","Sunderland","SUN",NA,2,3,0,0,0,0
+677,"Jenson","Jones","Jones",20,2,"232356.jpg","Sunderland","SUN",NA,2,3,0,0,0,0

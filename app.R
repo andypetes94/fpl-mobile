@@ -34,7 +34,8 @@ library(httr)
 
 #Players_History <- read.csv('./Players_History.csv')
 #Players_History <- read.csv('./24_25/Players_History.csv', encoding = "UTF-8")
-Players_History <- read.csv('./25_26/Players_History.csv', encoding = "UTF-8")
+#Players_History <- read.csv('./25_26/Players_History.csv', encoding = "UTF-8")
+Players_History <- read.csv('./26_27/Players_History.csv', encoding = "UTF-8")
 
 app_opts <-   list(
   theme = "ios",
@@ -154,7 +155,7 @@ shinyApp(
           tabName = "Tab2",
           icon = f7Icon("person"),
           HTML('<center><img src="./Player_Analysis.png" alt="Description" style="padding-top: 20px; padding-bottom: 0px; display: block; border: none;" width="400" </center>'),
-          f7Card(title = "Player Analysis Tool (25/26 Season)",
+          f7Card(title = "Player Analysis Tool",
                  f7Select(inputId = "player_position", label = "Select Position:", choices = c("GK","DEF","MID","ST"), selected = "MID"),
                  f7Slider(inputId = "player_gameweeks", label = "Select Gameweeks:", min = 1, max = 38, value = c(1,38), scaleSteps = 1, scale = TRUE, labels = tagList(f7Icon("calendar_badge_minus"),f7Icon("calendar_badge_plus"))),
                  f7Slider(inputId = "player_value", label = "Select Max Value (£) For Sample:", min = 1, max = 16, value = 16, step = 0.5, scaleSteps = 15, scale = TRUE, color = "lightblue", labels = tagList(f7Icon("circle"),f7Icon("money_pound_circle"))),
@@ -251,7 +252,7 @@ div.dataTables_scrollHead span {color: black;}
           HTML('<center><img src="./Team_Analysis.png" alt="Description" style="padding-top: 20px; padding-bottom: 0px; display: block; border: none;" width="400" </center>'),
           f7Card(
             title = "Enter your FPL ID",
-            f7TextArea(inputId = "FPL_ID", value = '75141', label = "Enter ID"),
+            f7TextArea(inputId = "FPL_ID", value = '5879447', label = "Enter ID"),
             textOutput("team_text"),
             textOutput("player_text"),
             textOutput("country_text"),
@@ -904,7 +905,8 @@ div.dataTables_scrollHead span {color: black;}
       }
       
       temp_df <- team_picks_parse(input$FPL_ID, max(Players_History$round)) %>%
-        left_join(Chips, by = c('event')) %>%
+        mutate(event = as.integer(as.character(event))) %>%
+        left_join(Chips, by = "event") %>%
         rename(chip = name) %>%
         mutate(chip_short = case_when(chip == 'wildcard' ~ 'WC',
                                       chip == 'freehit' ~ 'FH',
@@ -917,6 +919,7 @@ div.dataTables_scrollHead span {color: black;}
       
       
       Team_Summary <- temp_df %>%
+        mutate(overall_rank = as.numeric(as.character(overall_rank))) %>%
         #mutate(line_color = lead(overall_rank)) %>%
         mutate(line_color = lag(overall_rank)) %>%
         mutate(total_short = case_when(overall_rank >= 1000000 ~ paste0(round(overall_rank / 1000000, digits = 1), "M"),
@@ -984,6 +987,7 @@ div.dataTables_scrollHead span {color: black;}
         
         
         Team_Summary <- temp_df %>%
+          mutate(overall_rank = as.numeric(as.character(overall_rank))) %>%
           #mutate(line_color = lead(overall_rank)) %>%
           mutate(line_color = lag(overall_rank)) %>%
           mutate(total_short = case_when(overall_rank >= 1000000 ~ paste0(round(overall_rank / 1000000, digits = 1), "M"),

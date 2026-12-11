@@ -5,6 +5,8 @@ account: andypetes
 server: shinyapps.io
 hostUrl: https://api.shinyapps.io/v1
 appId: 12449975
-bundleId: 11131431
+bundleId: 12935988
 url: https://andypetes.shinyapps.io/Test_Mobile/
 version: 1
+asMultiple: FALSE
+asStatic: FALSE
